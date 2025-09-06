@@ -1,0 +1,20 @@
+# Java / Maven
+**/target/
+*.iml
+/.mvn/
+.mvn/
+
+# Node
+node_modules/
+build/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
